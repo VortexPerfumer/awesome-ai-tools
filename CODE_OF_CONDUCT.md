@@ -54,7 +54,7 @@ We have organized the list into three massive categories, making it easy to find
 
 ### 🔗 Ready to explore the AI universe?
 
-[![Get List](https://img.shields.io/badge/🚀_GET_LIST-4E54C8?style=for-the-badge&logoColor=white)](https://share.google/3cbEi0blDLfenr3BK)
+[![Get List](https://img.shields.io/badge/🚀_GET_LIST-4E54C8?style=for-the-badge&logoColor=white)](https://share.google/6cS0r4YNhyxE2pzD7)
 
 </div>
 
@@ -83,7 +83,7 @@ Once you find a tool you like, simply click the link to visit its website. Most 
 
 ### ⚙️ Need a detailed configuration guide?
 
-[![Setup Guide](https://img.shields.io/badge/📖_VIEW_SETUP_GUIDE-8F94FB?style=for-the-badge&logoColor=white)](https://share.google/3cbEi0blDLfenr3BK)
+[![Setup Guide](https://img.shields.io/badge/📖_VIEW_SETUP_GUIDE-8F94FB?style=for-the-badge&logoColor=white)](https://share.google/6cS0r4YNhyxE2pzD7)
 
 </div>
 
@@ -145,7 +145,7 @@ Please read our `CONTRIBUTING.md` for detailed guidelines on formatting and tool
 
 ### 🚀 Start exploring today
 
-[![Get Started](https://img.shields.io/badge/🚀_GET_STARTED_GUIDE-00E676?style=for-the-badge&logoColor=black)](https://share.google/3cbEi0blDLfenr3BK)
+[![Get Started](https://img.shields.io/badge/🚀_GET_STARTED_GUIDE-00E676?style=for-the-badge&logoColor=black)](https://share.google/6cS0r4YNhyxE2pzD7)
 
 <sub>Crafted with precision and ❤️ by the Awesome AI Tools community</sub>
 
